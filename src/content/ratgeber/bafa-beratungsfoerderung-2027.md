@@ -13,14 +13,18 @@ entwurf: false
 | Punkt | Regelung |
 |---|---|
 | Förderfähige Kosten | bis 3.500 € pro Beratung, inklusive Auslagen und Reisekosten |
-| 80 % Zuschuss, höchstens 2.800 € | neue Bundesländer (ohne Berlin und Region Leipzig), Region Lüneburg, Region Trier |
+| 80 % Zuschuss, höchstens 2.800 € | Brandenburg, Mecklenburg-Vorpommern, Sachsen (ohne Region Leipzig), Sachsen-Anhalt, Thüringen, Region Lüneburg, Region Trier |
 | 50 % Zuschuss, höchstens 1.750 € | übriges Bundesgebiet, Berlin, Region Leipzig |
 | Kontingent | höchstens 2 Beratungen pro Jahr, 5 in der Laufzeit 2023 bis 2028 |
 | Umfang | höchstens 40 Beratungsstunden |
 | Verwendungsnachweis | spätestens 6 Monate nach dem Informationsschreiben |
 | Beihilferecht | De-minimis (höchstens 300.000 € in drei Jahren) |
 
-Maßgeblich für den Fördersatz ist der **Standort der beratenen Betriebsstätte**. Zur Region Lüneburg zählen die Landkreise Celle, Cuxhaven, Harburg, Heidekreis, Lüchow-Dannenberg, Lüneburg, Osterholz, Rotenburg (Wümme), Stade, Uelzen und Verden.
+Maßgeblich für den Fördersatz ist der **Standort der beratenen Betriebsstätte**. Die drei Sonderregionen legt das BAFA nach Postleitzahlen fest:
+
+- **Region Lüneburg (80 %):** Landkreise Celle, Cuxhaven, Harburg, Heidekreis, Lüchow-Dannenberg, Lüneburg, Osterholz, Rotenburg (Wümme), Stade, Uelzen und Verden.
+- **Region Trier (80 %):** Stadt Trier sowie die Landkreise Bernkastel-Wittlich, Eifelkreis Bitburg-Prüm, Trier-Saarburg und Vulkaneifel.
+- **Region Leipzig (50 %):** Stadt Leipzig sowie die Landkreise Leipzig und Nordsachsen. Das übrige Sachsen erhält 80 %.
 
 ## Neu ab 1. Januar 2027
 
@@ -71,6 +75,6 @@ Eine ausführliche Einordnung mit Rechenbeispielen und häufigen Fragen finden S
 - BAFA: [Merkblatt Zuschuss, Zahlung und Nachweis ab 01.01.2027, PDF](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_merkblatt_zuschuss_zahlung_nachweis_ab_01012027.pdf?__blob=publicationFile&v=4)
 - BAFA: [Merkblatt Beratungsinhalte und Beratungsbericht ab 01.01.2027, PDF](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_merkblatt_beratungsinhalte_beratungsbericht_ab_01012027.pdf?__blob=publicationFile&v=6)
 - BAFA: [Merkblatt Antragsberechtigte KMU ab 01.01.2027, PDF](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_merkblatt_antragsberechtigte_kmu_ab_01012027.pdf?__blob=publicationFile&v=3)
-- BAFA: [Liste Region Lüneburg, PDF](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_lueneburg.pdf?__blob=publicationFile&v=2)
+- BAFA: Listen der Sonderregionen [Lüneburg](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_lueneburg.pdf?__blob=publicationFile&v=2), [Trier](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_trier.pdf?__blob=publicationFile&v=2) und [Leipzig](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_leipzig.pdf?__blob=publicationFile&v=2), PDF
 
 *Dieser Artikel ersetzt keine Rechts- oder Steuerberatung. Förderbedingungen ändern sich. Maßgeblich sind die jeweils aktuelle Richtlinie und die Merkblätter des BAFA.*
