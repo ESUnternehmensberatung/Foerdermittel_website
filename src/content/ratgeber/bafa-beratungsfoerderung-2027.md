@@ -34,13 +34,13 @@ Maßgeblich für den Fördersatz ist der **Standort der beratenen Betriebsstätt
 - **Weniger Unterschriften.** KMU-, De-minimis- und Grundrechte-Erklärung sind im Verwendungsnachweis enthalten. Unterschrieben werden nur noch Verwendungsnachweis und Beratungsbericht.
 - **Das Kontingent läuft weiter.** Beratungen aus den Jahren 2023 bis 2026 werden angerechnet.
 
-## Wichtig: Eine BAFA-Beratung ist keine Fördermittelberatung
+## Was gefördert wird und was nicht
 
-Gefördert werden konzeptionelle Beratungen zu wirtschaftlichen, finanziellen, personellen und organisatorischen Fragen der Unternehmensführung, zum Beispiel zu Organisation, Digitalisierung, Kosten, Personal oder Nachfolge. **Beratungen, die überwiegend das Thema Fördermittel behandeln, sind ausdrücklich ausgeschlossen.** Ebenso Beratungen, die überwiegend Recht, Versicherungen, Steuern, Buchführung oder Gutachten betreffen, und Beratungen, die auf den Verkauf von Produkten des Beraters zielen.
+Gefördert werden konzeptionelle Beratungen zu wirtschaftlichen, finanziellen, personellen und organisatorischen Fragen der Unternehmensführung, zum Beispiel zu Organisation, Digitalisierung, Kosten, Personal oder Nachfolge. Nicht gefördert werden Beratungen, die überwiegend Recht, Versicherungen, Steuern, Buchführung oder Gutachten betreffen, und Beratungen, die auf den Verkauf von Produkten des Beraters zielen.
 
 Für Arztpraxen, Zahnarztpraxen, Psychotherapie- und Heilpraktikerpraxen gilt eine Sonderregel: Hier wird nur die Einführung oder Anpassung eines Qualitätssicherungssystems gefördert.
 
-**Was das in der Praxis heißt:** Die geförderte Beratung schafft oft erst die Grundlage für weitere Förderung, etwa mit geordneten Zahlen, einem tragfähigen Konzept und klaren Investitionsplänen. Welche Programme danach passen, klären wir im kostenlosen Fördermittelbericht, getrennt von der BAFA-Beratung.
+**Was das in der Praxis heißt:** Die geförderte Beratung schafft oft erst die Grundlage für weitere Förderung, etwa mit geordneten Zahlen, einem tragfähigen Konzept und klaren Investitionsplänen. Welche Programme danach passen, zeigt unser kostenloser Fördermittelbericht.
 
 ## Der Antrag in sieben Schritten
 
@@ -55,7 +55,7 @@ Für Arztpraxen, Zahnarztpraxen, Psychotherapie- und Heilpraktikerpraxen gilt ei
 ## Die häufigsten Gründe für eine Ablehnung
 
 - Der Beratungsvertrag wurde vor dem Informationsschreiben unterschrieben.
-- Das Beratungsthema fällt unter die Ausschlüsse, etwa überwiegend Fördermittel, Steuern oder Recht.
+- Das Beratungsthema fällt unter die Ausschlüsse, etwa überwiegend Steuern oder Recht.
 - Die Beratung dauert länger als 40 Stunden. Eine anteilige Förderung gibt es nicht.
 - Der Beratungsbericht enthält keine betriebsindividuellen Empfehlungen mit Umsetzungsschritten.
 - Der KMU-Status wurde falsch eingeschätzt, weil verbundene Unternehmen oder Partnerunternehmen fehlen.

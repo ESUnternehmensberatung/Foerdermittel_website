@@ -53,7 +53,7 @@ Förderkredite der KfW und der Landesförderbanken laufen in der Regel **über d
 5. Sind frühere De-minimis-Beihilfen der letzten drei Jahre bekannt?
 6. Ist die Hausbank informiert?
 
-**Wenn mehrere Punkte offen sind:** Eine geförderte Beratung kann helfen, den Betrieb förderfähig zu machen, etwa mit Finanzplanung und geordneten Unterlagen. Das BAFA bezuschusst solche Beratungen. Gefördert wird dabei die Unternehmensberatung, nicht die reine Fördermittelbeschaffung.
+**Wenn mehrere Punkte offen sind:** Eine geförderte Beratung kann helfen, den Betrieb förderfähig zu machen, etwa mit Finanzplanung und geordneten Unterlagen. Das BAFA bezuschusst solche Beratungen zur Unternehmensführung mit 50 oder 80 Prozent.
 
 ## Quellen
 
