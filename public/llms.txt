@@ -1,0 +1,18 @@
+# Fördermittel-Finder
+
+> Fördermittelberatung für den deutschen Mittelstand: kostenloser Fördermittelbericht und Förder-Kompass zu Zuschüssen, Förderkrediten, Bürgschaften und Beratungsförderung (u. a. BAFA) für Bestandsunternehmen. Eine Kooperation von Schmal Unternehmensberatung und Prospero Beratungsgesellschaft mbH, BAFA-gelistet, tätig in Deutschland.
+
+## Hauptseiten
+
+- [Startseite](https://fördermittel-finder.de/): Überblick über Fördermittelberatung, Ablauf, Zielgruppen und das Kooperationsmodell zwischen Schmal Unternehmensberatung und Prospero Beratungsgesellschaft mbH.
+- [Wissen](https://fördermittel-finder.de/wissen/): Grundlagenwissen zu Förderarten (Zuschuss, Kredit, Bürgschaft, Steuerförderung, Beteiligungskapital), KMU-Definition, gängigen Förderprogrammen, Antragsprozess, häufigen Anlässen und typischen Fehlern bei der Antragstellung.
+- [Ratgeber](https://fördermittel-finder.de/ratgeber/): Vertiefende Fachartikel zu einzelnen Förderthemen.
+
+## Ratgeber-Artikel
+
+- [BAFA-Beratungsförderung bis 2028 verlängert](https://fördermittel-finder.de/ratgeber/bafa-beratungsfoerderung-2027/): Was sich ab 1. Januar 2027 beim Antragsverfahren der BAFA-Förderung für Unternehmensberatungen ändert, inklusive aktueller Fördersätze und Höchstbeträge nach Region.
+
+## Rechtliches
+
+- [Impressum](https://fördermittel-finder.de/impressum/)
+- [Datenschutzerklärung](https://fördermittel-finder.de/datenschutz/)
